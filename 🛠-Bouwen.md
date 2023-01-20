@@ -1,3 +1,4 @@
-In de bouwfase heb ik....
+# Search function
 
-*JAVASCIPT CODE SNIPPET EN UITLEG*
+
+# Filter function
